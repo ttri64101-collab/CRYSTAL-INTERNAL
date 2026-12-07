@@ -1,0 +1,11 @@
+{
+    "schema":  1,
+    "product":  "brmod-internal",
+    "file":  "Menduin.dll",
+    "kind":  "dll",
+    "version":  "20261207T024306.0488340Z",
+    "built_utc":  "2026-12-07T02:43:06.0488340Z",
+    "built_local":  "07/12/2026 09:43:06.0488340 +07:00",
+    "sha256":  "eaa65137b126c3e661f62b6a44afedda6b41ce7f965085537123619ac5053029",
+    "size":  28723712
+}
