@@ -1,0 +1,11 @@
+{
+    "schema":  1,
+    "product":  "internal",
+    "file":  "Crystalvn.dll",
+    "kind":  "dll",
+    "version":  "20261206T153345.9249595Z",
+    "built_utc":  "2026-12-06T15:33:45.9249595Z",
+    "built_local":  "06/12/2026 22:33:45.9249595 +07:00",
+    "sha256":  "d9220b74def39d1c39e67240667b229bf447c58435aace70b80932c51f0e1fbe",
+    "size":  28351488
+}
