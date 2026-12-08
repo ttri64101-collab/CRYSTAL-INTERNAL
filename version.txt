@@ -1,11 +1,11 @@
 {
     "schema":  1,
     "product":  "internal",
-    "file":  "CRYSTALMODS.dll",
+    "file":  "CRYSMODS.dll",
     "kind":  "dll",
-    "version":  "20261208T114100.3306541Z",
-    "built_utc":  "2026-12-08T11:41:00.3306541Z",
-    "built_local":  "08/12/2026 18:41:00.3306541 +07:00",
+    "version":  "20261208T114856.7368729Z",
+    "built_utc":  "2026-12-08T11:48:56.7368729Z",
+    "built_local":  "08/12/2026 18:48:56.7368729 +07:00",
     "sha256":  "5c792fe38f880d6875fa9bf718a01112eaecc075bf752361c3737ffeac6b7a31",
     "size":  28366336
 }
