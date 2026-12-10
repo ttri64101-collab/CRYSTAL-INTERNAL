@@ -3,9 +3,9 @@
     "product":  "internal",
     "file":  "CRYSMODS.dll",
     "kind":  "dll",
-    "version":  "20261209T103904.1776116Z",
-    "built_utc":  "2026-12-09T10:39:04.1776116Z",
-    "built_local":  "09/12/2026 17:39:04.1776116 +07:00",
-    "sha256":  "f63ca1c4f85b3b6cbbd546b73c29dc0adb7d89fbad275aa06dc01efc9c068726",
-    "size":  28363776
+    "version":  "20261210T005552.8031010Z",
+    "built_utc":  "2026-12-10T00:55:52.8031010Z",
+    "built_local":  "10/12/2026 07:55:52.8031010 +07:00",
+    "sha256":  "3147a93a65114132c43a7c270d9c877160d9e7d559e1e1e67ae486c5d00a4e02",
+    "size":  28367360
 }
